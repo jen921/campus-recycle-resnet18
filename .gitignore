@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large model weights & raw datasets (hosted on Google Drive)
+*.pth
+*.pt
+*.ckpt
+dataset/
+unsorted/
+train/
+val/
+test/
+field_test/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

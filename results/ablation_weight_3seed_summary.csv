@@ -1,0 +1,4 @@
+﻿weight_mode,val_ce_loss_mean,val_ce_loss_std,val_ce_loss,test_acc_mean,test_acc_std,test_acc,test_macro_f1_mean,test_macro_f1_std,test_macro_f1,recall_paper_mean,recall_paper_std,recall_paper,recall_paper_container_mean,recall_paper_container_std,recall_paper_container,recall_metal_can_mean,recall_metal_can_std,recall_metal_can
+none,0.5413,0.0407,0.5413 ± 0.0407,0.8571,0.0,0.8571 ± 0.0000,0.859,0.0094,0.8590 ± 0.0094,0.6667,0.0,0.6667 ± 0.0000,0.9394,0.0429,0.9394 ± 0.0429,0.9167,0.1179,0.9167 ± 0.1179
+sqrt,0.4945,0.0486,0.4945 ± 0.0486,0.873,0.0225,0.8730 ± 0.0225,0.8789,0.0189,0.8789 ± 0.0189,0.6667,0.0,0.6667 ± 0.0000,0.9394,0.0429,0.9394 ± 0.0429,1.0,0.0,1.0000 ± 0.0000
+inverse,0.4941,0.0383,0.4941 ± 0.0383,0.8889,0.0225,0.8889 ± 0.0225,0.8951,0.0211,0.8951 ± 0.0211,0.7222,0.0785,0.7222 ± 0.0785,0.9394,0.0429,0.9394 ± 0.0429,1.0,0.0,1.0000 ± 0.0000
