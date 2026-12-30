@@ -104,10 +104,12 @@ campus-recycle-resnet18/
 
 ## 5. 快速復現步驟（Google Colab T4 GPU）
 
-1. 將資料集依 `unsorted/{paper, paper_container, metal_can}`、`test/{...}`、`field_test/` 放置於 Google Drive `/content/drive/MyDrive/deeplearning_dataset/`。
-2. 開啟 `notebooks/02_colab_resnet18_train_eval.ipynb`（執行階段選 **T4 GPU**），按「全部執行」即可自動完成日期隔離同步、防洩漏檢查、RAM 預載快取、兩階段訓練、3×3 權重消融與場域推論（全程約 2.5–3 分鐘）。
-3. 開啟 `notebooks/03_gradio_demo_colab.ipynb` 載入 `best_resnet18_campus_3cls.pth`，即可取得公開 Gradio 互動辨識網址。
+* 📦 **完整資料集與最佳權重（`best_resnet18_campus_3cls.pth`）公開雲端**：[Google Drive `deeplearning_dataset`](https://drive.google.com/drive/folders/1qbEWXnQgOZNwuiswE0dYVfpMByRxzh60?usp=sharing)
+* 🎬 **53 秒 Gradio 雙防呆實機操作影片**：[`demo.mp4`](https://drive.google.com/file/d/1Z9M1ywZzKXw1z9BfY8ZQlAYId36a9nWa/view?usp=sharing)
 
+1. 點開上方 Google Drive 共用資料夾，選擇 **「新增捷徑至雲端硬碟 → 我的雲端硬碟」**（或下載後放置於 `/content/drive/MyDrive/deeplearning_dataset/`），即可完全對應程式預設路徑、免修改程式碼。
+2. 開啟 `notebooks/02_colab_resnet18_train_eval.ipynb`（執行階段選 **T4 GPU**），按「全部執行」即可自動完成日期隔離同步、防洩漏檢查、RAM 預載快取、兩階段訓練、3×3 權重消融與場域推論（全程約 2.5–3 分鐘）。
+3. 開啟 `notebooks/03_gradio_demo_colab.ipynb` 載入 `outputs/resnet18_3cls_exp/best_resnet18_campus_3cls.pth`，即可取得公開 Gradio 互動辨識網址。
 ---
 
 ## 6. 已知限制與未來改進方向
